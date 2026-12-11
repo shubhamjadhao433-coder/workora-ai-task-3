@@ -1,0 +1,96 @@
+WORKORA TASK KIT
+Generative AI - Task 3 of 7: Running an Open Model in Colab
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will run a small open language model, Qwen2.5-0.5B-Instruct, in Google
+Colab on a free GPU. You will ask it five questions at three temperatures,
+count tokens with its tokenizer, time its answers, look at the chances it
+gives to its next token, and choose settings for factual answers and for
+brainstorming.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-open-model-guide.pdf
+    How a model writes one token at a time, tokens and the hidden chat
+    template, temperature, top_p, top_k and max_new_tokens with a worked
+    picture, the model's own default settings, each step with what to look
+    for, and common problems.
+- 2-open-model-starter.ipynb
+    A Colab notebook that loads Qwen2.5-0.5B-Instruct, asks questions with a
+    fixed seed, counts tokens, times answers and draws the next-token
+    chances. The question loop, the token count and your settings are left
+    for you, with a check cell.
+- 3-observation-sheet.docx
+    One page for your notes: how each answer changed with temperature, your
+    token counts and speed, your chosen settings, and the three settings in
+    your own words.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-open-model-guide.pdf, especially "Temperature" and "top_p and
+    top_k".
+2.  Open 2-open-model-starter.ipynb in Colab and switch to a GPU: Runtime,
+    then Change runtime type.
+3.  Run all, then complete the loop that asks the five questions at 0.2, 0.7
+    and 1.2.
+4.  Complete count_tokens and read the token, time and next-token cells.
+5.  Note how the answers changed, using 3-observation-sheet.docx if it
+    helps.
+6.  Choose your factual and brainstorming settings, explain the three
+    settings, run the check cell, share.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook link (view access) with your code, outputs and notes.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Every answer was made with a fixed seed, so the numbers can be repeated.
+[ ] The notes quote real answers, including the wrong ones.
+[ ] The chosen settings are backed by what you saw.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free, with a free GPU when one
+    is available.
+- Hugging Face: Qwen2.5-0.5B-Instruct
+    https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+    The model card of the small open model these tasks use: size, licence
+    and example code.
+- Hugging Face Transformers: chat basics
+    https://huggingface.co/docs/transformers/en/conversations
+    Chatting with a model through the text-generation pipeline, and reading
+    its reply.
+- Hugging Face Transformers: GenerationConfig
+    https://huggingface.co/docs/transformers/en/main_classes/text_generation
+    The meaning and default of max_new_tokens, do_sample, temperature, top_p
+    and top_k.
+- Hugging Face Transformers: generation strategies
+    https://huggingface.co/docs/transformers/en/generation_strategies
+    Greedy decoding and sampling, and the settings that control them.
+- Google Colab: frequently asked questions
+    https://research.google.com/colaboratory/faq.html
+    Free GPUs, usage limits and how long a notebook can run.
+
+PLEASE NOTE
+-----------
+- Run this notebook in Google Colab: its first cell installs what it needs.
+  On your own computer it needs the same packages installed with pip.
+- The model is public and needs no sign-in. It downloads about 1 GB the
+  first time you run the notebook in a Colab session.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
